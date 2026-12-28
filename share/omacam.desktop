@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Omacam
+Comment=Take photos with your webcam
+Comment[pt_BR]=Tire fotos com sua webcam
+Comment[da]=Tag fotos med dit webkamera
+Comment[ar]=التقط صوراً بكاميرا الويب
+Exec=omacam
+Icon=omacam
+Terminal=false
+Categories=AudioVideo;Photography;Utility;
+Keywords=camera;webcam;photo;shutter;picture;foto;
+StartupWMClass=omacam
